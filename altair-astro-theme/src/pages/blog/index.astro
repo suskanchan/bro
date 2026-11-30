@@ -1,6 +1,7 @@
 ---
 import SiteLayout from "../../layouts/SiteLayout.astro";
 import posts from "../../data/posts.json";
+import "../../styles/blog.css";
 const years = [...new Set(posts.map(p => p.date.slice(0,4)))].sort().reverse();
 ---
 <SiteLayout title="Notes on design and code — Altair" description="Essays on product design, design systems and the front-end details that make software feel calm.">
