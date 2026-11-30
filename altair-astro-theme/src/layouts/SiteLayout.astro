@@ -1,5 +1,9 @@
 ---
-const { title = "Altair — Portfolio theme", description = "A portfolio and writing theme for Astro." } = Astro.props;
+const {
+  title = "Altair — Portfolio theme",
+  description = "A portfolio and writing theme for Astro.",
+  loadThemeCSS = true,
+} = Astro.props;
 ---
 <!doctype html>
 <html lang="en" data-theme="light">
@@ -10,7 +14,7 @@ const { title = "Altair — Portfolio theme", description = "A portfolio and wri
 <title>{title}</title>
 <meta name="description" content={description} />
 <link rel="preload" href="/fonts/bro.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="/theme.css" />
+{loadThemeCSS && <link rel="stylesheet" href="/theme.css" />}
 </head>
 <body>
 <slot />
